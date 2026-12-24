@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data | Food Supply Chains &amp; Food Loss and Waste</title>
+<style>
+:root{--navy:#14253c;--red:#c83e21;--teal:#007d75;--ink:#1c2935;--muted:#58636e;--paper:#f6f4ef;--line:#d6d6d1;--white:#fff;--width:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-size:18px;line-height:1.7;background:var(--white);-webkit-font-smoothing:antialiased}a{color:var(--navy);text-underline-offset:4px}a:focus-visible{outline:3px solid #f3ae36;outline-offset:4px}a:hover{color:var(--red)}.wrap{width:min(var(--width),calc(100% - 64px));margin-inline:auto}.preview{background:#fff4d8;color:#604619;font-size:14px;text-align:center;padding:8px 16px;border-bottom:1px solid #e8d6a9}.masthead{background:var(--navy);color:#fff;border-top:7px solid var(--red)}.masthead .wrap{padding:31px 0 26px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}.brand{font-size:clamp(28px,3.5vw,48px);font-weight:800;letter-spacing:.025em;line-height:1.2;margin:0}.eng{font-size:15px;letter-spacing:.12em;font-weight:500;margin:6px 0 0;color:#dbe4eb}.nav{border-bottom:1px solid var(--line);background:#fff}.nav ul{display:flex;list-style:none;padding:0;margin:0;gap:0;overflow:auto}.nav a{display:block;text-decoration:none;white-space:nowrap;padding:15px 23px;font-weight:700;font-size:17px;border-bottom:4px solid transparent}.nav a:first-child{padding-left:0}.nav a:hover,.nav .active{border-bottom-color:var(--red);color:var(--red)}.hero{background:var(--paper);padding:43px 0 39px;border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:55px;align-items:start}.kicker{font-weight:700;letter-spacing:.02em;font-size:18px;margin:0;color:var(--navy)}h1{font-size:clamp(32px,4vw,50px);line-height:1.25;margin:9px 0 17px;letter-spacing:-.02em;color:var(--navy)}.main-number{display:flex;align-items:baseline;gap:12px;white-space:nowrap;color:var(--red);font-variant-numeric:tabular-nums;line-height:1.02;margin:8px 0 7px}.main-number strong{font-size:clamp(78px,10vw,135px);letter-spacing:-.07em;font-weight:800}.main-number span{font-size:clamp(27px,4vw,46px);font-weight:700;letter-spacing:-.025em}.delta{font-size:19px;font-weight:700;display:inline-block;color:var(--navy);margin:5px 0 24px}.stack{display:flex;height:19px;width:100%;margin:8px 0 13px}.stack .business{width:51.41%;background:var(--navy)}.stack .household{flex:1;background:var(--teal)}.components{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:18px}.component{display:block;font-size:16px;font-weight:700}.component:before{content:"";display:inline-block;width:12px;height:12px;background:var(--navy);margin-right:8px}.component.house:before{background:var(--teal)}.component strong{display:block;font-size:34px;margin-top:2px;line-height:1.2;font-variant-numeric:tabular-nums}.source{font-size:14px;color:var(--muted);line-height:1.6;max-width:65ch;margin:12px 0 0}.source a{color:inherit}.chart .more{display:block;border-top:1px solid var(--line);padding-top:20px;margin:27px 0 0;font-size:17px;font-weight:700}.arrow{font-size:1.2em;display:inline-block;margin-left:8px;vertical-align:-.02em;color:var(--red)}main .section{padding:44px 0 38px}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:3px solid var(--navy);padding-bottom:12px;margin-bottom:0}.section-head h2{font-size:32px;line-height:1.3;margin:0;color:var(--navy)}.section-head span{font-size:15px;color:var(--muted)}.sections{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}.entry{display:flex;gap:15px;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding:22px 0;color:inherit;text-decoration:none}.entry h3{font-size:24px;color:var(--navy);line-height:1.35;margin:0 0 8px}.entry p{font-size:17px;color:var(--muted);line-height:1.65;margin:0}.entry .arrow{font-size:27px;flex:none}.entry:hover h3{color:var(--red)}.reading{margin-top:33px;background:#eff6f5;border-left:5px solid var(--teal);padding:22px 25px}.reading h3{margin:0 0 6px;color:var(--navy);font-size:22px}.reading p{margin:0;font-size:17px;line-height:1.65}footer{background:var(--navy);color:#fff;margin-top:25px;padding:27px 0}.foot{display:flex;align-items:start;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot strong{font-size:20px}.foot small{font-size:14px;color:#c9d7e4}.foot a{color:#fff;font-size:16px;text-decoration:none}.foot a:hover{text-decoration:underline}.footer-nav{display:flex;flex-wrap:wrap;gap:20px}
+@media(max-width:850px){.wrap{width:calc(100% - 40px)}.hero-grid{grid-template-columns:1fr;gap:24px}.main-number strong{font-size:100px}.nav a{padding:13px 16px}.masthead .wrap{align-items:start}.sections{gap:0 24px}}
+@media(max-width:520px){body{font-size:17px}.wrap{width:calc(100% - 32px)}.masthead .wrap{padding:22px 0;display:block}.brand{font-size:28px}.eng{font-size:12px}.nav a{font-size:15px;padding-inline:12px}.hero{padding:27px 0}.main-number strong{font-size:91px}.main-number span{font-size:31px}.hero-grid{gap:21px}.components{gap:16px}.component strong{font-size:31px}.sections{grid-template-columns:1fr}.section-head h2{font-size:26px}.section-head span{display:none}.entry h3{font-size:22px}.entry p{font-size:16px}.reading{padding:17px 19px}.reading p{font-size:16px}main .section{padding:29px 0}.footer-nav{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* English-led editorial typography; Japanese explanatory text remains full-size. */
+.masthead .wrap{gap:28px;align-items:flex-end}
+.brand{font-size:clamp(28px,3.6vw,47px);line-height:1.12;letter-spacing:-.035em;max-width:970px}
+.brand span{display:inline-block}
+.eng{font-size:19px;line-height:1.45;letter-spacing:.035em;margin-top:11px;font-weight:600;color:#e2eaf1}
+
+
+
+.nav a:first-child{padding-left:23px}
+.nav li:first-child a{padding-left:0}
+.nav a{font-size:18px;letter-spacing:-.02em}
+h1{font-size:clamp(32px,3.9vw,51px);letter-spacing:-.035em}
+.ja-heading{display:block;font-size:22px;letter-spacing:.015em;font-weight:600;margin-top:8px}
+.muted-label{font-size:16px;font-weight:500;color:var(--muted)}
+.component{font-size:18px}
+.component-ja{display:block;margin-left:20px;font-weight:500;font-size:16px;color:var(--muted)}
+
+
+.section-head h2{font-size:34px;letter-spacing:-.025em}
+.entry h3{font-size:27px;letter-spacing:-.025em}
+.entry p,.reading p{font-size:18px;line-height:1.7}
+.reading h3{font-size:24px}
+.foot strong{font-size:22px;letter-spacing:-.015em}
+.foot small{font-size:16px}
+@media(max-width:850px){
+ .brand{font-size:36px}
+ .masthead .wrap{display:block}
+ 
+ .nav a:first-child{padding-left:16px}
+ .nav li:first-child a{padding-left:0}
+ .section-head h2{font-size:30px}
+ .entry h3{font-size:24px}
+}
+@media(max-width:520px){
+ .brand{font-size:29px}
+ .eng{font-size:17px}
+ 
+ 
+ 
+ .nav a{font-size:16px}
+ .nav a:first-child{padding-left:12px}
+ .nav li:first-child a{padding-left:0}
+ .ja-heading{font-size:20px}
+ .component{font-size:16px}
+ .component-ja{font-size:15px}
+ 
+ .section-head h2{font-size:28px}
+ .entry h3{font-size:25px}
+ .entry p,.reading p{font-size:17px}
+}
+
+/* One coherent lead statistic, without a separate trend chart. */
+.masthead .wrap{display:block}
+.brand{max-width:none}
+.hero-grid{grid-template-columns:1.15fr 1fr;align-items:end;column-gap:64px;row-gap:19px}
+.hero .delta{margin:5px 0 0}
+.breakdown{padding-bottom:6px}
+.breakdown .components{margin-bottom:0}
+.hero .source{grid-column:1/-1;margin:0;max-width:none}
+@media(max-width:850px){
+ .hero-grid{grid-template-columns:1fr;row-gap:22px}
+ .breakdown{padding-bottom:0}
+}
+
+/* Japan and Global: editorial indicators, not an interchangeable ranking. */
+.indicator-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.indicator{min-width:0}
+.global-indicator{border-left:1px solid var(--line);padding-left:40px}
+.indicator h1,.indicator h2{display:flex;align-items:baseline;gap:15px;color:var(--navy);font-size:36px;line-height:1.2;letter-spacing:-.03em;margin:0 0 23px;font-weight:800}
+.year{font-size:17px;letter-spacing:0;color:var(--muted);font-weight:600}
+.metric-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.metric{min-width:0}
+.metric-label{font-size:18px;font-weight:750;margin:0;color:var(--navy);line-height:1.35}
+.metric-ja{font-size:16px;margin:5px 0 0;color:var(--muted)}
+.metric-value{white-space:nowrap;line-height:1.12;margin:8px 0 7px;color:var(--navy);font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.metric-value strong{font-size:clamp(35px,4.2vw,62px);font-weight:800}
+.metric-value span{font-weight:700;font-size:22px;margin-left:4px;letter-spacing:0}
+.metric-value.loss{color:var(--red)}
+.metric-value.waste{color:var(--teal)}
+.metric-context{font-size:15px;color:var(--muted);margin:3px 0 0}
+.share-track{height:13px;background:#c8d2db;margin:15px 0 12px;overflow:hidden}
+.share-loss{width:21.9002%;height:100%;background:var(--red)}
+.sector-table{border-collapse:collapse;width:100%;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
+.sector-table th,.sector-table td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right}
+.sector-table th:first-child{text-align:left}
+.sector-table thead th{font-weight:650;color:var(--muted);font-size:14px}
+.sector-table tbody td:last-child{color:var(--red);font-weight:700}
+.method-note{font-size:16px;line-height:1.65;color:var(--muted);margin:14px 0 0}
+.global-note{border-top:1px solid var(--line);padding-top:15px;margin-top:23px}
+.indicator .source{font-size:14px;margin-top:10px}
+.comparison .section-head{margin-bottom:18px}
+.comparison-sub{font-size:24px;color:var(--navy);margin:0 0 5px}
+.comparison-intro{font-size:17px;margin:0 0 16px;color:var(--muted)}
+.table-wrap{overflow-x:auto}
+.global-table{border-collapse:collapse;min-width:640px;width:100%;color:var(--ink);font-size:17px;font-variant-numeric:tabular-nums}
+.global-table th,.global-table td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+.global-table thead th{background:var(--navy);color:white;font-size:16px;font-weight:650;line-height:1.3}
+.global-table thead th span{display:block;font-size:13px;font-weight:400;color:#e0e9f2;margin-top:2px}
+.global-table td:first-child{text-align:center;width:60px;color:var(--muted)}
+.global-table td:nth-child(3),.global-table td:nth-child(4),.global-table th:nth-child(3),.global-table th:nth-child(4){text-align:right}
+.global-table tbody tr:nth-child(even){background:#f9f9f6}
+.global-table tbody tr.japan-row{background:#e4f2f0}
+.global-table tbody tr.japan-row th{color:var(--teal)}
+.country-ja{font-size:15px;font-weight:400;color:var(--muted);margin-left:5px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:950px){
+ .indicator-grid{grid-template-columns:1fr;gap:28px}
+ .global-indicator{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:24px}
+ .metric-value strong{font-size:56px}
+}
+@media(max-width:520px){
+ .indicator h1,.indicator h2{font-size:31px;margin-bottom:18px}
+ .metric-pair{gap:12px}
+ .metric-label{font-size:16px}
+ .metric-ja,.metric-context{font-size:14px}
+ .metric-value strong{font-size:clamp(34px,10vw,48px)}
+ .metric-value span{font-size:18px}
+ .sector-table th,.sector-table td{padding:6px 3px}
+ .country-ja{display:block;margin-left:0}
+}
+
+.international-jump{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:18px;font-weight:700;color:var(--navy);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px}
+.international-jump span{color:var(--red);font-size:21px}
+.international-jump:hover{color:var(--red)}
+#international{scroll-margin-top:20px}
+
+/* Sector-specific confidence and year make the national estimates interpretable. */
+.table-unit{font-size:15px;color:var(--muted);margin:0 0 10px}
+.sector-comparison{min-width:980px}
+.sector-comparison th,.sector-comparison td{padding:10px 11px}
+.sector-comparison thead th:nth-child(n+3),.sector-comparison tbody td:nth-child(n+3){text-align:right}
+.sector-comparison .country-ja{display:block;margin-left:0}
+.sector-comparison .combined-total{font-weight:750;color:var(--navy)}
+.sector-comparison .sector-number{white-space:nowrap}
+.sector-comparison .confidence{display:block;font-size:13px;font-weight:600;color:var(--muted);line-height:1.3}
+.sector-comparison .conf-h{color:var(--teal)}
+.sector-comparison .conf-vl,.sector-comparison .conf-l{color:#955039}
+.confidence-legend{font-size:15px;color:var(--muted);margin:13px 0 0;line-height:1.6}
+
+.details-hero{padding:34px 0;background:var(--paper);border-bottom:1px solid var(--line)}
+.details-hero h1{margin:0 0 8px}
+.details-hero p{margin:0;color:var(--muted);font-size:18px}
+.detail-nav{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:22px}
+.detail-nav a{font-weight:700;font-size:17px}
+.details-section{padding:36px 0 28px;scroll-margin-top:20px}
+.details-section h2{font-size:30px;color:var(--navy);letter-spacing:-.025em;margin:0;padding-bottom:10px;border-bottom:3px solid var(--navy)}
+.details-section h3{font-size:22px;margin:24px 0 7px;color:var(--navy)}
+.details-section p{margin:12px 0}
+.details-section ul{padding-left:25px;margin:12px 0}
+.details-section li{margin:6px 0}
+.detail-table{width:100%;border-collapse:collapse;font-size:17px;margin:15px 0;font-variant-numeric:tabular-nums}
+.detail-table th,.detail-table td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:right}
+.detail-table th:first-child,.detail-table td:first-child{text-align:left}
+.detail-table thead th{background:var(--navy);color:white;line-height:1.4;font-size:16px}
+.detail-table tfoot th,.detail-table tfoot td{font-weight:bold;background:#e8eeef}
+.detail-table tbody tr:nth-child(even){background:#f9f9f6}
+.detail-source-list{list-style:none;padding:0!important}
+.detail-source-list li{border-bottom:1px solid var(--line);padding:13px 0}
+.detail-source-list li a{font-weight:700;font-size:18px}
+.detail-source-list li span{display:block;color:var(--muted);font-size:16px;margin-top:3px}
+.data-callout{border-left:5px solid var(--teal);background:#eff6f5;padding:17px 20px;margin:19px 0}
+.data-callout p{margin:4px 0}
+.back-link{font-weight:700}
+@media(max-width:520px){
+ .details-section h2{font-size:25px}
+ .details-section h3{font-size:21px}
+ .detail-table th,.detail-table td{padding:7px 6px;font-size:15px}
+}
+.ai-credit{font-size:13px;line-height:1.5;color:#c9d7e4;margin:10px 0 0}
+</style>
+</head>
+<body>
+
+<header class="masthead"><div class="wrap"><div><p class="brand" lang="en"><span>Food Supply Chains &amp;</span> <span>Food Loss and Waste</span></p><p class="eng">食品サプライチェーン＆食品ロス研究</p></div></div></header>
+<nav class="nav" aria-label="主要ナビゲーション"><div class="wrap"><ul><li><a href="index.html">Home</a></li><li><a class="active" href="#top" aria-current="page">Data</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/policy.html">Policy</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/practice.html">Practice</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/research.html">Research</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/education.html">Education</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/outreach.html">Publications &amp; Outreach</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/about.html">About</a></li></ul></div></nav>
+
+<main id="top">
+<section class="details-hero"><div class="wrap">
+  <h1 lang="en">Data: Sources &amp; Methodology</h1>
+  <p>食品ロス・食品廃棄物の統計、定義、算定範囲および一次資料</p>
+  <div class="detail-nav"><a href="#japan-methodology">Japan</a><a href="#global-methodology">Global Indicators</a><a href="#agriculture-methodology">Agriculture</a><a href="#international-methodology">International Comparison</a><a href="#qfd">Food Bank QFD</a></div>
+</div></section>
+<section class="details-section" id="japan-methodology"><div class="wrap">
+  <h2 lang="en">Japan — National Estimates</h2>
+  <p>2024年度（2026年6月30日公表）の日本の食品廃棄物等・食品ロス推計。事業系は食品リサイクル法に基づく報告と統計調査、家庭系は市町村の家庭ごみ等に関する調査に基づく。事業系は食品製造・卸売・小売・外食を対象とし、農業等の一次生産はこの集計に含まれない。</p>
+  <div class="table-wrap"><table class="detail-table"><thead><tr><th scope="col">Sector</th><th scope="col">食品廃棄物等<br>万t</th><th scope="col">うち食品ロス<br>万t</th></tr></thead>
+  <tbody><tr><th scope="row">Food Manufacturing</th><td>1,241</td><td>110</td></tr><tr><th scope="row">Wholesale</th><td>16</td><td>9</td></tr><tr><th scope="row">Retail</th><td>91</td><td>48</td></tr><tr><th scope="row">Food Service</th><td>115</td><td>70</td></tr><tr><th scope="row">Households</th><td>642</td><td>224</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td>2,105</td><td>461</td></tr></tfoot></table></div>
+  <p class="method-note">食品廃棄物等は有価物も含む。食品ロスは可食部分と推計される内数であり、両者を加算しない。飼料・肥料等に再生利用されたものも含まれる。</p>
+  <h3 lang="en">Primary Sources</h3>
+  <ul class="detail-source-list">
+    <li><a href="https://www.env.go.jp/press/press_05155.html">環境省｜我が国の食品ロスの発生量の推計値（令和6年度）</a><span>2026年6月30日公表。家庭系・事業系の年度別推計。</span></li>
+    <li><a href="https://www.maff.go.jp/j/press/shokuhin/recycle/260630.html">農林水産省｜事業系食品ロス量（2024年度推計値）</a><span>業種別食品ロス量・事業系削減目標。</span></li>
+    <li><a href="https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/attach/pdf/161227_4-234.pdf">農林水産省｜食品廃棄物等の利用状況等（2024年度推計）</a><span>食品廃棄物等と食品ロスの関係、業種別内訳、資源利用のフロー、推計方法。</span></li>
+    <li><a href="https://www.env.go.jp/content/000406690.pdf">環境省｜令和7年度 家庭系食品廃棄物等の推計報告書</a><span>家庭系推計の調査方法・詳細データ。</span></li>
+  </ul>
+</div></section>
+<section class="details-section" id="global-methodology"><div class="wrap">
+  <h2 lang="en">Global Indicators — SDG 12.3</h2>
+  <h3 lang="en">Food Loss (FAO)</h3>
+  <p>2023年の世界推計：13.3%。収穫・と畜・漁獲段階から貯蔵・輸送・加工・卸売等、小売前までを対象とする。収穫前の損失はこの指標で網羅されない。</p>
+  <p><a href="https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/1231-global-food-losses/">FAO｜SDG Indicator 12.3.1(a)</a></p>
+  <h3 lang="en">Food Waste (UNEP)</h3>
+  <p>2022年の世界推計：約10.52億トン（132kg/人・年）。小売、外食・給食、家庭の3部門の可食部・不可食部を対象とする。卸売は原則としてFAOのFood Loss Indexの範囲である。ただし基礎となる各国の測定範囲は同一ではない。</p>
+  <table class="detail-table"><thead><tr><th scope="col">Sector</th><th scope="col">million t/year</th><th scope="col">kg/person/year</th></tr></thead><tbody><tr><th scope="row">Household</th><td>631</td><td>79</td></tr><tr><th scope="row">Retail</th><td>131</td><td>17</td></tr><tr><th scope="row">Food Service</th><td>290</td><td>36</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td>1,052</td><td>132</td></tr></tfoot></table>
+  <p class="method-note">FAOのFood LossとUNEPのFood Wasteは対象段階・分母・基準年が異なる。日本の食品ロス（可食部）ともそのまま比較できない。</p>
+  <p><a href="https://wedocs.unep.org/handle/20.500.11822/45230">UNEP｜Food Waste Index Report 2024</a> ／ <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-12-03-01b.pdf">UN｜SDG 12.3.1(b) Metadata</a></p>
+</div></section>
+<section class="details-section" id="agriculture-methodology"><div class="wrap">
+  <h2 lang="en">Primary Production &amp; Agricultural Losses</h2>
+  <p>農業・一次生産における損失は、食品ロス・食品廃棄物をサプライチェーン全体から理解するうえで重要な領域である。日本の食品リサイクル法に基づく事業系推計には一次生産は含まれない。FAOの指標は収穫・と畜・漁獲段階以降を対象とするが、収穫前・未収穫の損失を網羅しない。</p>
+  <p>規格外農産物、未収穫、産地での廃棄や用途転換を区別して扱う。飼料等への転用や販売・寄附を一律に廃棄として扱わず、定義・計測段階・最終用途を明記する。比較可能な推計がない場合は、ゼロではなく未把握として扱う。</p>
+  <p><a href="https://www.fao.org/platform-food-loss-waste/food-loss/introduction/en">FAO｜Food Loss: Definition &amp; Scope</a> ／ <a href="https://www.fao.org/platform-food-loss-waste/food-loss/food-loss-measurement/en">FAO｜Food Loss Measurement</a></p>
+</div></section>
+<section class="details-section" id="international-methodology"><div class="wrap">
+  <h2 lang="en">International Comparison — Methodology</h2>
+  <p>UNEP Food Waste Index Report 2024 Appendix（2024年7月）の部門別国別推計を用い、家庭・小売・外食の3部門の合計をポータルで再集計した。3部門の数値が揃う国・地域228件のうち、合計推計量上位20か国をトップページに掲載。</p>
+  <p>トップページの標準表示はAnnual total（百万トン／年）で、3部門の合計推計量の降順。Per capita（kg／人・年）に切り替えると、選定済みの20か国を家庭系の一人当たり発生量の降順に並べ替える。世界推計を比較基準として併記し、家庭系の一人当たり量は両表示で確認できる。これは一人当たり量の世界全体のランキングではない。</p>
+  <p>本サイトのDownstream BusinessはUNEPのRetail・Food Serviceをまとめた表示上の区分で、UNEPの新たな公式部門名ではない。卸売・製造等を含む日本の事業系全体とは区別する。UNEP報告書のRetailの定義では卸売（ISIC 46-30）はFAOのFood Loss Indexに属する（Table 26）。</p>
+  <h3 lang="en">Reference Year &amp; Confidence</h3>
+  <p>2022年は推計の基準年。元の測定・調査年は国や部門で異なるため、2022年の実測値を意味しない。日本の家庭系には2020年の調査値を2022年人口で換算した値が用いられている。</p>
+  <table class="detail-table"><thead><tr><th scope="col">Confidence</th><th scope="col">推計の性質</th></tr></thead><tbody><tr><th scope="row">H — High</th><td>国別データに基づく高信頼度推計</td></tr><tr><th scope="row">M — Medium</th><td>国別データに基づく中程度の信頼度</td></tr><tr><th scope="row">L — Low</th><td>外挿推計</td></tr><tr><th scope="row">VL — Very Low</th><td>限定的なデータからの外挿推計</td></tr></tbody></table>
+  <p>外食・小売は実測データが少なく、国によっては他国の平均値を用いた推計になる。推計量順位を削減実績や廃棄効率の評価とみなさない。</p>
+  <div class="data-callout"><h3 style="margin-top:0" lang="en">Total Volume vs. Per Capita</h3><p>中国の家庭系推計は76kg/人・年で、世界平均79kgをやや下回る。一方、人口規模が大きく絶対量は大きい。小売・外食を含む3部門合計は約142kg/人・年（世界平均132kg）。総量と一人当たり量、さらに部門別の違いを区別して解釈する必要がある。</p><p>家庭系の比較では人口当たり量が有用である。一方、小売・外食等は流通・産業構造、輸出入、観光・外食需要の違いも関係するため、人口当たり量だけでは評価しにくい。経済的な影響を検討する際は総量も参考になるが、金額ベースの評価には価格や処理費用等の追加データが必要となる。</p></div>
+  <h3 lang="en">Primary Sources</h3>
+  <ul class="detail-source-list">
+    <li><a href="https://wedocs.unep.org/handle/20.500.11822/45963">UNEP｜Food Waste Index Report 2024 Appendix</a><span>§1.3.2–1.3.3：推計と信頼度、§3.1–3.3：家庭、小売、外食の国別推計。総量は百万トンに換算し、表示時に丸めた。</span></li>
+    <li><a href="https://wedocs.unep.org/handle/20.500.11822/45230">UNEP｜Food Waste Index Report 2024</a><span>本編、国別の元データ・算定方法の情報、世界推計（Table 23）。</span></li>
+  </ul>
+  <p><a class="back-link" href="index.html#international">← International Comparison</a></p>
+</div></section>
+<section class="details-section" id="qfd"><div class="wrap">
+  <h2 lang="en">Food Bank QFD</h2>
+  <p>フードバンク取扱量・QFD資料は既存のDataページで閲覧できる。</p>
+  <p><a href="https://tomiontom.github.io/foodloss-portal/data.html">Data: Food Bank QFD</a></p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong lang="en">Food Supply Chains &amp; Food Loss and Waste</strong><br><small>食品サプライチェーン＆食品ロス研究</small><p class="ai-credit" lang="en">AI-assisted by ChatGPT (OpenAI) — design, implementation and drafting.</p></div><div class="footer-nav"><a href="index.html">Home</a><a href="https://tomiontom.github.io/foodloss-portal/about.html">About</a></div></div></footer>
+</body></html>

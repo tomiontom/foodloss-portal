@@ -1,263 +1,296 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="日本のフードロス情報ハブ。研究者・政策担当者・食品事業者向けのプロフェッショナルポータル。">
-  <title>フードロス・ポータル | Food Loss Portal Japan</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Food Supply Chains &amp; Food Loss and Waste｜食品サプライチェーン＆食品ロス研究</title>
+<style>
+:root{--navy:#14253c;--red:#c83e21;--teal:#007d75;--ink:#1c2935;--muted:#58636e;--paper:#f6f4ef;--line:#d6d6d1;--white:#fff;--width:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-size:18px;line-height:1.7;background:var(--white);-webkit-font-smoothing:antialiased}a{color:var(--navy);text-underline-offset:4px}a:focus-visible{outline:3px solid #f3ae36;outline-offset:4px}a:hover{color:var(--red)}.wrap{width:min(var(--width),calc(100% - 64px));margin-inline:auto}.preview{background:#fff4d8;color:#604619;font-size:14px;text-align:center;padding:8px 16px;border-bottom:1px solid #e8d6a9}.masthead{background:var(--navy);color:#fff;border-top:7px solid var(--red)}.masthead .wrap{padding:31px 0 26px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}.brand{font-size:clamp(28px,3.5vw,48px);font-weight:800;letter-spacing:.025em;line-height:1.2;margin:0}.eng{font-size:15px;letter-spacing:.12em;font-weight:500;margin:6px 0 0;color:#dbe4eb}.nav{border-bottom:1px solid var(--line);background:#fff}.nav ul{display:flex;list-style:none;padding:0;margin:0;gap:0;overflow:auto}.nav a{display:block;text-decoration:none;white-space:nowrap;padding:15px 23px;font-weight:700;font-size:17px;border-bottom:4px solid transparent}.nav a:first-child{padding-left:0}.nav a:hover,.nav .active{border-bottom-color:var(--red);color:var(--red)}.hero{background:var(--paper);padding:43px 0 39px;border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:55px;align-items:start}.kicker{font-weight:700;letter-spacing:.02em;font-size:18px;margin:0;color:var(--navy)}h1{font-size:clamp(32px,4vw,50px);line-height:1.25;margin:9px 0 17px;letter-spacing:-.02em;color:var(--navy)}.main-number{display:flex;align-items:baseline;gap:12px;white-space:nowrap;color:var(--red);font-variant-numeric:tabular-nums;line-height:1.02;margin:8px 0 7px}.main-number strong{font-size:clamp(78px,10vw,135px);letter-spacing:-.07em;font-weight:800}.main-number span{font-size:clamp(27px,4vw,46px);font-weight:700;letter-spacing:-.025em}.delta{font-size:19px;font-weight:700;display:inline-block;color:var(--navy);margin:5px 0 24px}.stack{display:flex;height:19px;width:100%;margin:8px 0 13px}.stack .business{width:51.41%;background:var(--navy)}.stack .household{flex:1;background:var(--teal)}.components{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:18px}.component{display:block;font-size:16px;font-weight:700}.component:before{content:"";display:inline-block;width:12px;height:12px;background:var(--navy);margin-right:8px}.component.house:before{background:var(--teal)}.component strong{display:block;font-size:34px;margin-top:2px;line-height:1.2;font-variant-numeric:tabular-nums}.source{font-size:14px;color:var(--muted);line-height:1.6;max-width:65ch;margin:12px 0 0}.source a{color:inherit}.chart .more{display:block;border-top:1px solid var(--line);padding-top:20px;margin:27px 0 0;font-size:17px;font-weight:700}.arrow{font-size:1.2em;display:inline-block;margin-left:8px;vertical-align:-.02em;color:var(--red)}main .section{padding:44px 0 38px}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:3px solid var(--navy);padding-bottom:12px;margin-bottom:0}.section-head h2{font-size:32px;line-height:1.3;margin:0;color:var(--navy)}.section-head span{font-size:15px;color:var(--muted)}.sections{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}.entry{display:flex;gap:15px;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding:22px 0;color:inherit;text-decoration:none}.entry h3{font-size:24px;color:var(--navy);line-height:1.35;margin:0 0 8px}.entry p{font-size:17px;color:var(--muted);line-height:1.65;margin:0}.entry .arrow{font-size:27px;flex:none}.entry:hover h3{color:var(--red)}.reading{margin-top:33px;background:#eff6f5;border-left:5px solid var(--teal);padding:22px 25px}.reading h3{margin:0 0 6px;color:var(--navy);font-size:22px}.reading p{margin:0;font-size:17px;line-height:1.65}footer{background:var(--navy);color:#fff;margin-top:25px;padding:27px 0}.foot{display:flex;align-items:start;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot strong{font-size:20px}.foot small{font-size:14px;color:#c9d7e4}.foot a{color:#fff;font-size:16px;text-decoration:none}.foot a:hover{text-decoration:underline}.footer-nav{display:flex;flex-wrap:wrap;gap:20px}
+@media(max-width:850px){.wrap{width:calc(100% - 40px)}.hero-grid{grid-template-columns:1fr;gap:24px}.main-number strong{font-size:100px}.nav a{padding:13px 16px}.masthead .wrap{align-items:start}.sections{gap:0 24px}}
+@media(max-width:520px){body{font-size:17px}.wrap{width:calc(100% - 32px)}.masthead .wrap{padding:22px 0;display:block}.brand{font-size:28px}.eng{font-size:12px}.nav a{font-size:15px;padding-inline:12px}.hero{padding:27px 0}.main-number strong{font-size:91px}.main-number span{font-size:31px}.hero-grid{gap:21px}.components{gap:16px}.component strong{font-size:31px}.sections{grid-template-columns:1fr}.section-head h2{font-size:26px}.section-head span{display:none}.entry h3{font-size:22px}.entry p{font-size:16px}.reading{padding:17px 19px}.reading p{font-size:16px}main .section{padding:29px 0}.footer-nav{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* English-led editorial typography; Japanese explanatory text remains full-size. */
+.masthead .wrap{gap:28px;align-items:flex-end}
+.brand{font-size:clamp(28px,3.6vw,47px);line-height:1.12;letter-spacing:-.035em;max-width:970px}
+.brand span{display:inline-block}
+.eng{font-size:19px;line-height:1.45;letter-spacing:.035em;margin-top:11px;font-weight:600;color:#e2eaf1}
+
+
+
+.nav a:first-child{padding-left:23px}
+.nav li:first-child a{padding-left:0}
+.nav a{font-size:18px;letter-spacing:-.02em}
+h1{font-size:clamp(32px,3.9vw,51px);letter-spacing:-.035em}
+.ja-heading{display:block;font-size:22px;letter-spacing:.015em;font-weight:600;margin-top:8px}
+.muted-label{font-size:16px;font-weight:500;color:var(--muted)}
+.component{font-size:18px}
+.component-ja{display:block;margin-left:20px;font-weight:500;font-size:16px;color:var(--muted)}
+
+
+.section-head h2{font-size:34px;letter-spacing:-.025em}
+.entry h3{font-size:27px;letter-spacing:-.025em}
+.entry p,.reading p{font-size:18px;line-height:1.7}
+.reading h3{font-size:24px}
+.foot strong{font-size:22px;letter-spacing:-.015em}
+.foot small{font-size:16px}
+@media(max-width:850px){
+ .brand{font-size:36px}
+ .masthead .wrap{display:block}
+ 
+ .nav a:first-child{padding-left:16px}
+ .nav li:first-child a{padding-left:0}
+ .section-head h2{font-size:30px}
+ .entry h3{font-size:24px}
+}
+@media(max-width:520px){
+ .brand{font-size:29px}
+ .eng{font-size:17px}
+ 
+ 
+ 
+ .nav a{font-size:16px}
+ .nav a:first-child{padding-left:12px}
+ .nav li:first-child a{padding-left:0}
+ .ja-heading{font-size:20px}
+ .component{font-size:16px}
+ .component-ja{font-size:15px}
+ 
+ .section-head h2{font-size:28px}
+ .entry h3{font-size:25px}
+ .entry p,.reading p{font-size:17px}
+}
+
+/* One coherent lead statistic, without a separate trend chart. */
+.masthead .wrap{display:block}
+.brand{max-width:none}
+.hero-grid{grid-template-columns:1.15fr 1fr;align-items:end;column-gap:64px;row-gap:19px}
+.hero .delta{margin:5px 0 0}
+.breakdown{padding-bottom:6px}
+.breakdown .components{margin-bottom:0}
+.hero .source{grid-column:1/-1;margin:0;max-width:none}
+@media(max-width:850px){
+ .hero-grid{grid-template-columns:1fr;row-gap:22px}
+ .breakdown{padding-bottom:0}
+}
+
+/* Japan and Global: editorial indicators, not an interchangeable ranking. */
+.indicator-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.indicator{min-width:0}
+.global-indicator{border-left:1px solid var(--line);padding-left:40px}
+.indicator h1,.indicator h2{display:flex;align-items:baseline;gap:15px;color:var(--navy);font-size:36px;line-height:1.2;letter-spacing:-.03em;margin:0 0 23px;font-weight:800}
+.year{font-size:17px;letter-spacing:0;color:var(--muted);font-weight:600}
+.metric-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.metric{min-width:0}
+.metric-label{font-size:18px;font-weight:750;margin:0;color:var(--navy);line-height:1.35}
+.metric-ja{font-size:16px;margin:5px 0 0;color:var(--muted)}
+.metric-value{white-space:nowrap;line-height:1.12;margin:8px 0 7px;color:var(--navy);font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.metric-value strong{font-size:clamp(35px,4.2vw,62px);font-weight:800}
+.metric-value span{font-weight:700;font-size:22px;margin-left:4px;letter-spacing:0}
+.metric-value.loss{color:var(--red)}
+.metric-value.waste{color:var(--teal)}
+.metric-context{font-size:15px;color:var(--muted);margin:3px 0 0}
+.share-track{height:13px;background:#c8d2db;margin:15px 0 12px;overflow:hidden}
+.share-loss{width:21.9002%;height:100%;background:var(--red)}
+.sector-table{border-collapse:collapse;width:100%;font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
+.sector-table th,.sector-table td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right}
+.sector-table th:first-child{text-align:left}
+.sector-table thead th{font-weight:650;color:var(--muted);font-size:14px}
+.sector-table tbody td:last-child{color:var(--red);font-weight:700}
+.method-note{font-size:16px;line-height:1.65;color:var(--muted);margin:14px 0 0}
+.global-note{border-top:1px solid var(--line);padding-top:15px;margin-top:23px}
+.indicator .source{font-size:14px;margin-top:10px}
+.comparison .section-head{margin-bottom:18px}
+.comparison-sub{font-size:24px;color:var(--navy);margin:0 0 5px}
+.comparison-intro{font-size:17px;margin:0 0 16px;color:var(--muted)}
+.table-wrap{overflow-x:auto}
+.global-table{border-collapse:collapse;min-width:640px;width:100%;color:var(--ink);font-size:17px;font-variant-numeric:tabular-nums}
+.global-table th,.global-table td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
+.global-table thead th{background:var(--navy);color:white;font-size:16px;font-weight:650;line-height:1.3}
+.global-table thead th span{display:block;font-size:13px;font-weight:400;color:#e0e9f2;margin-top:2px}
+.global-table td:first-child{text-align:center;width:60px;color:var(--muted)}
+.global-table td:nth-child(3),.global-table td:nth-child(4),.global-table th:nth-child(3),.global-table th:nth-child(4){text-align:right}
+.global-table tbody tr:nth-child(even){background:#f9f9f6}
+.global-table tbody tr.japan-row{background:#e4f2f0}
+.global-table tbody tr.japan-row th{color:var(--teal)}
+.country-ja{font-size:15px;font-weight:400;color:var(--muted);margin-left:5px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:950px){
+ .indicator-grid{grid-template-columns:1fr;gap:28px}
+ .global-indicator{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:24px}
+ .metric-value strong{font-size:56px}
+}
+@media(max-width:520px){
+ .indicator h1,.indicator h2{font-size:31px;margin-bottom:18px}
+ .metric-pair{gap:12px}
+ .metric-label{font-size:16px}
+ .metric-ja,.metric-context{font-size:14px}
+ .metric-value strong{font-size:clamp(34px,10vw,48px)}
+ .metric-value span{font-size:18px}
+ .sector-table th,.sector-table td{padding:6px 3px}
+ .country-ja{display:block;margin-left:0}
+}
+
+.international-jump{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:18px;font-weight:700;color:var(--navy);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px}
+.international-jump span{color:var(--red);font-size:21px}
+.international-jump:hover{color:var(--red)}
+#international{scroll-margin-top:20px}
+
+/* Sector-specific confidence and year make the national estimates interpretable. */
+.table-unit{font-size:15px;color:var(--muted);margin:0 0 10px}
+.sector-comparison{min-width:980px}
+.sector-comparison th,.sector-comparison td{padding:10px 11px}
+.sector-comparison thead th:nth-child(n+3),.sector-comparison tbody td:nth-child(n+3){text-align:right}
+.sector-comparison .country-ja{display:block;margin-left:0}
+.sector-comparison .combined-total{font-weight:750;color:var(--navy)}
+.sector-comparison .sector-number{white-space:nowrap}
+.sector-comparison .confidence{display:block;font-size:13px;font-weight:600;color:var(--muted);line-height:1.3}
+.sector-comparison .conf-h{color:var(--teal)}
+.sector-comparison .conf-vl,.sector-comparison .conf-l{color:#955039}
+.confidence-legend{font-size:15px;color:var(--muted);margin:13px 0 0;line-height:1.6}
+
+.comparison-controls{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+.comparison-controls button{border:1px solid #a8b1bb;background:#fff;color:var(--navy);font-family:inherit;font-size:17px;font-weight:700;line-height:1.25;padding:11px 17px;cursor:pointer;border-radius:3px}
+.comparison-controls button[aria-pressed="true"]{color:#fff;background:var(--navy);border-color:var(--navy)}
+.comparison-controls button span{font-size:14px;font-weight:500;margin-left:5px}
+.comparison-controls button:focus-visible{outline:3px solid #f3ae36;outline-offset:3px}
+.comparison-panel[hidden]{display:none!important}
+.sector-comparison .household-header{background:var(--teal)}
+.sector-comparison .household-focus{background:#e8f5f1;color:#005a55;font-weight:800}
+.sector-comparison .world-row{background:#edf0f3!important;font-weight:700}
+.sector-comparison.percapita-comparison{min-width:850px}
+.percapita-comparison th:nth-child(n+2),.percapita-comparison td{text-align:right}
+.percapita-comparison tbody td:first-child{width:auto;color:var(--ink)}
+.percapita-comparison tbody th:first-child{text-align:left}
+.percapita-comparison .annual-scale{color:var(--muted)}
+@media(max-width:520px){.comparison-controls button{font-size:16px;padding:10px 13px}}
+
+/* Scope and neutral supply-chain comparison */
+.chain-section{padding:30px 0 10px}
+.chain-section .section-head{margin-bottom:18px}
+.chain-grid{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1fr);gap:8px;align-items:stretch}
+.chain-arrow{display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;color:var(--navy);line-height:1;user-select:none}
+.chain-stage{border:1px solid var(--line);border-top:5px solid var(--navy);background:var(--paper);padding:17px 19px;min-width:0}
+.chain-agriculture{border-top-color:#997244}
+.chain-upstream{border-top-color:var(--teal)}
+.chain-downstream{border-top-color:var(--red)}
+.chain-stage h3{font-size:24px;line-height:1.25;margin:0 0 6px;color:var(--navy)}
+.chain-stage h3 span{font-size:15px;color:var(--muted);font-weight:600}
+.chain-stage p{margin:0;font-size:16px;line-height:1.6}
+.chain-stage .chain-ja{font-weight:700;margin:0 0 8px}
+.chain-stage .coverage-status{font-size:14px;line-height:1.4;font-weight:750;margin:10px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
+.coverage-gap{color:#685b4d}
+.coverage-in{color:var(--teal)}
+.chain-agriculture,.chain-upstream{border-top-color:#958a77;background:#f5f3ef}
+.chain-downstream{border-top-color:var(--teal);background:#e8f5f1}
+
+.chain-note{font-size:15px;color:var(--muted);margin:12px 0 0}
+.sector-comparison thead th.business-group{text-align:center;background:#31465c;border-bottom:1px solid #aebdcc}
+.sector-comparison thead .business-subhead th{background:#31465c;text-align:right}
+.sector-comparison.annual-comparison .household-header{background:var(--navy)}
+.sector-comparison.annual-comparison .household-focus{background:transparent;color:var(--ink);font-weight:600}
+.sector-comparison.annual-comparison .combined-total{font-weight:800}
+.sector-comparison thead th[rowspan="2"]{vertical-align:bottom}
+@media(max-width:750px){.chain-grid{grid-template-columns:1fr;gap:6px}.chain-arrow{transform:rotate(90deg);height:25px;font-size:27px}.chain-stage{padding:14px 16px}.chain-stage h3{font-size:22px}}
+.ai-credit{font-size:13px;line-height:1.5;color:#c9d7e4;margin:10px 0 0}
+</style>
 </head>
 <body>
 
-  <!-- ========== HEADER / NAV ========== -->
-  <header class="site-header" id="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="nav-brand">
-        <span class="brand-ja">フードロス・ポータル</span>
-        <span class="brand-en">Food Loss Portal Japan</span>
-      </a>
-
-      <nav class="nav-main" id="nav-main" aria-label="メインナビゲーション">
-        <ul>
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="data.html"><span lang="ja">データ</span> / Data</a></li>
-          <li><a href="policy.html"><span lang="ja">政策</span> / Policy</a></li>
-          <li><a href="practice.html"><span lang="ja">実践</span> / Practice</a></li>
-          <li><a href="research.html"><span lang="ja">研究</span> / Research</a></li>
-          <li><a href="education.html"><span lang="ja">教育</span> / Education</a></li>
-          <li><a href="outreach.html"><span lang="ja">発信・業績</span></a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
-      </nav>
-
-      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-main" aria-label="メニューを開閉する">
-        <span></span><span></span><span></span>
-      </button>
+<header class="masthead"><div class="wrap"><div><p class="brand" lang="en"><span>Food Supply Chains &amp;</span> <span>Food Loss and Waste</span></p><p class="eng">食品サプライチェーン＆食品ロス研究</p></div></div></header>
+<nav class="nav" aria-label="主要ナビゲーション"><div class="wrap"><ul><li><a class="active" href="#top" aria-current="page">Home</a></li><li><a href="methodology.html">Data</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/policy.html">Policy</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/practice.html">Practice</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/research.html">Research</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/education.html">Education</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/outreach.html">Publications &amp; Outreach</a></li><li><a href="https://tomiontom.github.io/foodloss-portal/about.html">About</a></li></ul></div></nav>
+<main id="top">
+<section class="hero" aria-label="Key indicators in Japan and worldwide"><div class="wrap indicator-grid">
+  <article class="indicator japan-indicator" aria-labelledby="japan-heading">
+    <h1 id="japan-heading" lang="en">Japan <span class="year">FY 2024</span></h1>
+    <div class="metric-pair">
+      <div class="metric"><p class="metric-label" lang="en">Food Waste, etc.</p><p class="metric-ja">食品廃棄物等</p><p class="metric-value"><strong>2,105</strong><span>万t</span></p></div>
+      <div class="metric"><p class="metric-label" lang="en">Edible Food Loss</p><p class="metric-ja">うち食品ロス</p><p class="metric-value loss"><strong>461</strong><span>万t</span></p></div>
     </div>
-  </header>
-
-  <main>
-
-    <!-- ========== HERO ========== -->
-    <section class="hero">
-      <div class="hero-bg-accent"></div>
-      <div class="container hero-content">
-        <div class="hero-tagline">
-          <p class="tagline-ja" lang="ja">食品ロス（ゼロ）は<br>目標ではない。</p>
-          <div class="tagline-divider"></div>
-          <p class="tagline-en">Food Loss (Zero)<br>is Not the Goal.</p>
-        </div>
-        <p class="hero-sub" lang="ja">
-          データ・政策・実践の視点から、日本のフードロス問題を読み解く<br>
-          研究者・政策担当者・食品事業者のための情報ハブ
-        </p>
-        <div class="hero-cta">
-          <a href="data.html" class="btn btn-primary">データを見る / View Data</a>
-          <a href="about.html" class="btn btn-ghost">このサイトについて / About</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== KEY METRICS ========== -->
-    <section class="section metrics-section">
-      <div class="container">
-        <header class="section-header">
-          <h2>
-            <span lang="ja">主要指標</span>
-            <span class="en-label">Key Indicators</span>
-          </h2>
-          <p class="section-note">農林水産省・環境省「食品ロス量推計値」より / Source: MAFF & MOE</p>
-        </header>
-        <div class="metrics-grid">
-          <div class="metric-card">
-            <div class="metric-number">472<span class="metric-unit" lang="ja">万トン</span></div>
-            <div class="metric-desc">
-              <p lang="ja">食品ロス発生量（2022年度）</p>
-              <p class="en">Food Loss Generated (FY2022)</p>
-            </div>
-            <div class="metric-delta delta-down">▼ 前年比 −51万トン</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-number">37<span class="metric-unit">kg</span></div>
-            <div class="metric-desc">
-              <p lang="ja">一人当たり年間廃棄量</p>
-              <p class="en">Per Capita Annual Waste</p>
-            </div>
-            <div class="metric-delta">≈ 101g/日（1日1食分）</div>
-          </div>
-          <div class="metric-card accent-card">
-            <div class="metric-number">50<span class="metric-unit">%</span></div>
-            <div class="metric-desc">
-              <p lang="ja">2030年削減目標</p>
-              <p class="en">2030 Reduction Target</p>
-            </div>
-            <div class="metric-delta">2000年度比 489万トン→245万トン</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-number">2.6<span class="metric-unit" lang="ja">兆円</span></div>
-            <div class="metric-desc">
-              <p lang="ja">推定経済的損失</p>
-              <p class="en">Estimated Economic Loss</p>
-            </div>
-            <div class="metric-delta" lang="ja">食料安全保障の観点からも重要</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== CONTENTS OVERVIEW ========== -->
-    <section class="section contents-section">
-      <div class="container">
-        <header class="section-header">
-          <h2>
-            <span lang="ja">コンテンツ</span>
-            <span class="en-label">Contents</span>
-          </h2>
-        </header>
-        <div class="contents-grid">
-
-          <a href="data.html" class="content-card">
-            <div class="card-marker">01</div>
-            <div class="card-body">
-              <h3 lang="ja">データ <span class="card-en">/ Data</span></h3>
-              <p lang="ja">日本の推移・国際比較・品目別・セクター別の詳細データと可視化</p>
-            </div>
-            <div class="card-arrow">→</div>
-          </a>
-
-          <a href="policy.html" class="content-card">
-            <div class="card-marker">02</div>
-            <div class="card-body">
-              <h3 lang="ja">政策 <span class="card-en">/ Policy</span></h3>
-              <p lang="ja">食品ロス削減推進法・各省庁動向・地方自治体の取り組み</p>
-            </div>
-            <div class="card-arrow">→</div>
-          </a>
-
-          <a href="practice.html" class="content-card">
-            <div class="card-marker">03</div>
-            <div class="card-body">
-              <h3 lang="ja">実践 <span class="card-en">/ Practice</span></h3>
-              <p lang="ja">てまえどり・ドギーバッグ・フードドライブ・食品寄附・フードバンク</p>
-            </div>
-            <div class="card-arrow">→</div>
-          </a>
-
-          <a href="research.html" class="content-card">
-            <div class="card-marker">04</div>
-            <div class="card-body">
-              <h3 lang="ja">研究 <span class="card-en">/ Research</span></h3>
-              <p lang="ja">発生メカニズム・査読論文・Beer Gameシミュレーション</p>
-            </div>
-            <div class="card-arrow">→</div>
-          </a>
-
-          <a href="education.html" class="content-card">
-            <div class="card-marker">05</div>
-            <div class="card-body">
-              <h3 lang="ja">教育 <span class="card-en">/ Education</span></h3>
-              <p lang="ja">講義資料・授業紹介・教育コンテンツのアーカイブ</p>
-            </div>
-            <div class="card-arrow">→</div>
-          </a>
-
-          <a href="outreach.html" class="content-card">
-            <div class="card-marker">06</div>
-            <div class="card-body">
-              <h3 lang="ja">発信・業績 <span class="card-en">/ Outreach &amp; Works</span></h3>
-              <p lang="ja">著書・論文リスト・講演実績・メディア掲載</p>
-            </div>
-            <div class="card-arrow">→</div>
-          </a>
-
-          <a href="about.html" class="content-card content-card--about">
-            <div class="card-marker">07</div>
-            <div class="card-body">
-              <h3 lang="ja">About</h3>
-              <p lang="ja">プロフィール・研究室・連絡先</p>
-            </div>
-            <div class="card-arrow">→</div>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== LATEST UPDATES ========== -->
-    <section class="section updates-section">
-      <div class="container">
-        <header class="section-header">
-          <h2>
-            <span lang="ja">最新情報</span>
-            <span class="en-label">Latest Updates</span>
-          </h2>
-          <a href="#" class="view-all" lang="ja">すべて見る →</a>
-        </header>
-        <ul class="updates-list">
-          <li class="update-item">
-            <time class="update-date" datetime="2025-06">2025.06</time>
-            <span class="update-tag tag-data">データ</span>
-            <p class="update-text" lang="ja">農林水産省・環境省「令和4年度食品ロス量推計値」公表（472万トン）</p>
-          </li>
-          <li class="update-item">
-            <time class="update-date" datetime="2025-06">2025.06</time>
-            <span class="update-tag tag-policy">政策</span>
-            <p class="update-text" lang="ja">食品ロス削減推進法に基づく基本方針の改定動向を更新</p>
-          </li>
-          <li class="update-item">
-            <time class="update-date" datetime="2025-05">2025.05</time>
-            <span class="update-tag tag-research">研究</span>
-            <p class="update-text" lang="ja">新着論文：サプライチェーンにおける食品ロス発生メカニズムの分析</p>
-          </li>
-          <li class="update-item">
-            <time class="update-date" datetime="2025-04">2025.04</time>
-            <span class="update-tag tag-practice">実践</span>
-            <p class="update-text" lang="ja">「てまえどり」推進に関する小売業者へのインタビュー調査結果を公開</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <p class="footer-title" lang="ja">フードロス・ポータル</p>
-        <p class="footer-subtitle">Food Loss Portal Japan</p>
-        <p class="footer-tagline" lang="ja">食品ロス（ゼロ）は目標ではない。</p>
-      </div>
-      <nav class="footer-nav" aria-label="フッターナビゲーション">
-        <div class="footer-nav-col">
-          <h4 lang="ja">コンテンツ</h4>
-          <ul>
-            <li><a href="data.html" lang="ja">データ / Data</a></li>
-            <li><a href="policy.html" lang="ja">政策 / Policy</a></li>
-            <li><a href="practice.html" lang="ja">実践 / Practice</a></li>
-            <li><a href="research.html" lang="ja">研究 / Research</a></li>
-          </ul>
-        </div>
-        <div class="footer-nav-col">
-          <h4 lang="ja">情報</h4>
-          <ul>
-            <li><a href="education.html" lang="ja">教育 / Education</a></li>
-            <li><a href="outreach.html" lang="ja">発信・業績</a></li>
-            <li><a href="about.html">About</a></li>
-          </ul>
-        </div>
-      </nav>
+    <div class="share-track" role="img" aria-label="食品廃棄物等2,105万トンのうち食品ロス461万トン"><div class="share-loss"></div></div>
+    <table class="sector-table"><thead><tr><th scope="col">Sector</th><th scope="col">廃棄物等（万t）</th><th scope="col">食品ロス（万t）</th></tr></thead><tbody><tr><th scope="row">Business</th><td>1,463</td><td>237</td></tr><tr><th scope="row">Households</th><td>642</td><td>224</td></tr></tbody></table>
+    <p class="method-note">Businessは製造・卸売・小売・外食。農業等の一次生産は集計対象外。食品廃棄物等は有価物を含み、食品ロスは可食部の内数。</p>
+    <p class="source">Source: <a href="https://www.env.go.jp/press/press_05155.html">環境省</a>・<a href="https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/161227_4.html">農林水産省</a>、<a href="https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/attach/pdf/161227_4-234.pdf">食品廃棄物等の利用状況等</a>（2024年度推計）</p>
+  </article>
+  <article class="indicator global-indicator" aria-labelledby="global-heading">
+    <h2 id="global-heading" lang="en">Global <span class="year">SDG 12.3</span></h2>
+    <div class="metric-pair">
+      <div class="metric"><p class="metric-label" lang="en">Food Loss (FAO)</p><p class="metric-ja">収穫段階から小売前</p><p class="metric-value"><strong>13.3</strong><span>%</span></p><p class="metric-context">2023年｜世界推計</p></div>
+      <div class="metric"><p class="metric-label" lang="en">Food Waste (UNEP)</p><p class="metric-ja">小売・外食・家庭</p><p class="metric-value waste"><strong>10.5</strong><span>億t</span></p><p class="metric-context">2022年｜世界推計</p></div>
     </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; 2025 フードロス・ポータル Japan. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="js/main.js"></script>
-</body>
-</html>
+    <a class="international-jump" href="#international" lang="en">International Comparison <span aria-hidden="true">↓</span></a>
+    <p class="method-note global-note">Food LossとFood Wasteは計測対象段階・分母・参照年の異なる指標。日本の可食部に基づく定義とも一致しない。</p>
+    <p class="source">Source: <a href="https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/1231-global-food-losses/">FAO SDG 12.3.1(a)</a> / <a href="https://wedocs.unep.org/handle/20.500.11822/45230">UNEP Food Waste Index Report 2024</a></p>
+  </article>
+</div></section>
+<section class="section"><div class="wrap"><div class="section-head"><h2 lang="en">Topics &amp; Resources</h2></div><div class="sections">
+<a class="entry" href="methodology.html"><div><h3 lang="en">Data &amp; Indicators</h3><p>食品ロス・廃棄物の統計、経年変化、国際比較、Food Bankの取扱量（QFD）。</p></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="entry" href="https://tomiontom.github.io/foodloss-portal/policy.html"><div><h3 lang="en">Policy &amp; Governance</h3><p>政策・法制度、国際規格、行政施策、Food Loss and Waste Management。</p></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="entry" href="https://tomiontom.github.io/foodloss-portal/practice.html"><div><h3 lang="en">Practice &amp; Case Studies</h3><p>生産・流通・消費段階の実践、Food Donation、Food Access、資源循環の事例。</p></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="entry" href="https://tomiontom.github.io/foodloss-portal/research.html"><div><h3 lang="en">Research &amp; Analysis</h3><p>食品ロスの発生メカニズム、Supply Chain Management、経済・社会・環境の視点からの分析。</p></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="entry" href="https://tomiontom.github.io/foodloss-portal/education.html"><div><h3 lang="en">Education</h3><p>フードシステムに関する講義資料、Beer Game、教育コンテンツ。</p></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="entry" href="https://tomiontom.github.io/foodloss-portal/outreach.html"><div><h3 lang="en">Publications &amp; Outreach</h3><p>Publications、講演・セミナー、メディア掲載、社会への情報発信。</p></div><span class="arrow" aria-hidden="true">→</span></a>
+</div><aside class="reading"><h3 lang="en">Definition, Scope &amp; Methodology</h3><p>Food LossとFood Wasteの定義、算定範囲、測定方法は統計によって異なります。国際比較ではサプライチェーン上の対象段階や調査年、各国の制度・社会的背景を考慮する必要があります。</p></aside></div></section>
+<section class="chain-section" id="international" aria-labelledby="chain-heading"><div class="wrap">
+  <div class="section-head"><h2 id="chain-heading" lang="en">Food Supply Chain</h2></div>
+  <div class="chain-grid">
+    <article class="chain-stage chain-agriculture"><h3>Primary Production</h3><p class="chain-ja">農業・一次生産</p><p class="coverage-status coverage-gap">Not covered in the comparison</p><p>収穫前・未収穫等。国際比較可能な推計値は未掲載。</p></article>
+    <span class="chain-arrow" aria-hidden="true">→</span>
+    <article class="chain-stage chain-upstream"><h3>Upstream <span>FAO Food Loss</span></h3><p class="chain-ja">収穫・貯蔵・輸送・加工・卸売</p><p class="coverage-status coverage-gap">Not covered in the comparison</p><p>世界の指標は掲載。国別・部門別の比較表は未掲載。</p></article>
+    <span class="chain-arrow" aria-hidden="true">→</span>
+    <article class="chain-stage chain-downstream"><h3>Downstream <span>UNEP Food Waste</span></h3><p class="chain-ja">小売・外食・家庭</p><p class="coverage-status coverage-in">Covered in the comparison</p><p>国別・部門別の推計を掲載。</p></article>
+  </div>
+  <p class="chain-note">以下のInternational Comparisonは、Downstream（小売・外食・家庭）を対象とする。一次生産・上流は推計範囲・算定方法・データの比較可能性に制約があり、国別比較表には未掲載。詳細は <a href="methodology.html#international-methodology">Scope &amp; Methodology</a> へ。</p>
+</div></section>
+<section class="section comparison" id="international-comparison"><div class="wrap">
+  <div class="section-head"><h2 lang="en">International Comparison</h2></div>
+  <h3 class="comparison-sub" lang="en">Food Waste by Country &amp; Sector</h3>
+  <p class="comparison-intro">下流の事業系（小売・外食）と家庭の3部門合計推計量上位20か国。UNEP Food Waste Index Report 2024のLevel 1国別推計に基づく。</p>
+  <div class="comparison-controls" aria-label="表示単位の切り替え">
+    <button type="button" id="show-annual" aria-controls="annual-panel" aria-pressed="true">Annual total <span>年間総量</span></button>
+    <button type="button" id="show-percapita" aria-controls="percapita-panel" aria-pressed="false">Per capita <span>一人当たり</span></button>
+  </div>
+  <div class="comparison-panel" id="percapita-panel" hidden>
+    <p class="table-unit">単位：kg/person/year（kg／人・年）｜Annual totalのみ百万t／年。総量上位20か国を家庭系の一人当たり量の降順で表示。</p>
+    <div class="table-wrap" role="region" aria-label="Food waste per capita by country and sector" tabindex="0"><table class="global-table sector-comparison percapita-comparison">
+    <caption class="sr-only">UNEP 2022年基準：総量上位20か国を家庭系一人当たり量で並べ替え</caption>
+    <thead><tr><th rowspan="2" scope="col">Country</th><th rowspan="2" scope="col">Year<span>推計年</span></th><th scope="colgroup" colspan="2" class="business-group">Downstream Business<span>下流の事業系</span></th><th rowspan="2" scope="col" class="household-header">Household<span>家庭（kg/人・年）</span></th><th rowspan="2" scope="col">Total<span>3部門合計（概算）</span></th><th rowspan="2" scope="col">Annual total<span>million t/year</span></th></tr><tr class="business-subhead"><th scope="col">Retail<span>小売</span></th><th scope="col">Food Service<span>外食・給食</span></th></tr></thead>
+    <tbody><tr class="world-row"><th scope="row">World <span class="country-ja">世界平均</span></th><td>2022</td><td>17</td><td>36</td><td class="household-focus">79</td><td class="combined-total">132</td><td class="annual-scale">1,052</td></tr><tr><th scope="row"><span lang="en">Egypt</span><span class="country-ja">エジプト</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">31<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">163<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈204</td><td class="annual-scale">22.62</td></tr><tr><th scope="row"><span lang="en">Tanzania</span><span class="country-ja">タンザニア</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">31<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">152<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈193</td><td class="annual-scale">12.63</td></tr><tr><th scope="row"><span lang="en">Iraq</span><span class="country-ja">イラク</span></th><td class="estimate-year">2022</td><td class="sector-number">31<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">30<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number household-focus">143<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈204</td><td class="annual-scale">9.12</td></tr><tr><th scope="row"><span lang="en">Pakistan</span><span class="country-ja">パキスタン</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">32<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">130<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈172</td><td class="annual-scale">40.70</td></tr><tr><th scope="row"><span lang="en">Nigeria</span><span class="country-ja">ナイジェリア</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">31<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">113<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈154</td><td class="annual-scale">33.71</td></tr><tr><th scope="row"><span lang="en">Mexico</span><span class="country-ja">メキシコ</span></th><td class="estimate-year">2022</td><td class="sector-number">45<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number">64<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number household-focus">105<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈214</td><td class="annual-scale">27.38</td></tr><tr><th scope="row"><span lang="en">Türkiye</span><span class="country-ja">トルコ</span></th><td class="estimate-year">2022</td><td class="sector-number">31<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">29<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">102<span class="confidence conf-l" title="Low confidence: extrapolated estimate">L</span></td><td class="combined-total">≈162</td><td class="annual-scale">13.89</td></tr><tr><th scope="row"><span lang="en">Brazil</span><span class="country-ja">ブラジル</span></th><td class="estimate-year">2022</td><td class="sector-number">3<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number">48<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">94<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈145</td><td class="annual-scale">31.10</td></tr><tr><th scope="row"><span lang="en">Iran</span><span class="country-ja">イラン</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">32<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">93<span class="confidence conf-l" title="Low confidence: extrapolated estimate">L</span></td><td class="combined-total">≈135</td><td class="annual-scale">11.94</td></tr><tr><th scope="row"><span lang="en">Thailand</span><span class="country-ja">タイ</span></th><td class="estimate-year">2022</td><td class="sector-number">50<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">40<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">86<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈176</td><td class="annual-scale">12.64</td></tr><tr><th scope="row"><span lang="en">Bangladesh</span><span class="country-ja">バングラデシュ</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">32<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">82<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈124</td><td class="annual-scale">21.32</td></tr><tr><th scope="row"><span lang="en">China</span><span class="country-ja">中国</span></th><td class="estimate-year">2022</td><td class="sector-number">20<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number">46<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number household-focus">76<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈142</td><td class="annual-scale">201.97</td></tr><tr><th scope="row"><span lang="en">United States</span><span class="country-ja">米国</span></th><td class="estimate-year">2022</td><td class="sector-number">12<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number">74<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number household-focus">73<span class="confidence conf-h" title="High confidence">H</span></td><td class="combined-total">≈159</td><td class="annual-scale">53.67</td></tr><tr><th scope="row"><span lang="en">Vietnam</span><span class="country-ja">ベトナム</span></th><td class="estimate-year">2022</td><td class="sector-number">44<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">40<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">72<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈156</td><td class="annual-scale">15.38</td></tr><tr><th scope="row"><span lang="en">Ethiopia</span><span class="country-ja">エチオピア</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">31<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">69<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈110</td><td class="annual-scale">13.58</td></tr><tr><th scope="row"><span lang="en">DR Congo</span><span class="country-ja">コンゴ民主共和国</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">31<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">62<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈103</td><td class="annual-scale">10.19</td></tr><tr class="japan-row"><th scope="row"><span lang="en">Japan</span><span class="country-ja">日本</span></th><td class="estimate-year">2022</td><td class="sector-number">9<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number">12<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number household-focus">60<span class="confidence conf-h" title="High confidence">H</span></td><td class="combined-total">≈81</td><td class="annual-scale">9.99</td></tr><tr><th scope="row"><span lang="en">India</span><span class="country-ja">インド</span></th><td class="estimate-year">2022</td><td class="sector-number">10<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">32<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">55<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈97</td><td class="annual-scale">137.94</td></tr><tr><th scope="row"><span lang="en">Indonesia</span><span class="country-ja">インドネシア</span></th><td class="estimate-year">2022</td><td class="sector-number">50<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">40<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">53<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈143</td><td class="annual-scale">39.54</td></tr><tr><th scope="row"><span lang="en">Philippines</span><span class="country-ja">フィリピン</span></th><td class="estimate-year">2022</td><td class="sector-number">44<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">40<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number household-focus">26<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">≈110</td><td class="annual-scale">12.73</td></tr></tbody>
+    </table></div>
+  </div>
+  <div class="comparison-panel" id="annual-panel">
+    <p class="table-unit">単位：million tonnes/year（百万t／年）｜Household per capitaのみkg／人・年。3部門の合計推計量の降順。</p>
+    <div class="table-wrap" role="region" aria-label="Annual food waste totals by country and sector" tabindex="0"><table class="global-table sector-comparison annual-comparison">
+    <caption class="sr-only">UNEP 2022年基準：3部門の総量上位20か国</caption>
+    <thead><tr><th rowspan="2" scope="col">Rank</th><th rowspan="2" scope="col">Country</th><th rowspan="2" scope="col">Year<span>推計年</span></th><th scope="colgroup" colspan="2" class="business-group">Downstream Business<span>下流の事業系</span></th><th rowspan="2" scope="col">Household<span>家庭</span></th><th rowspan="2" scope="col">Total<span>3部門合計</span></th><th rowspan="2" scope="col" class="household-header">Household per capita<span>kg/person/year</span></th></tr><tr class="business-subhead"><th scope="col">Retail<span>小売</span></th><th scope="col">Food Service<span>外食・給食</span></th></tr></thead>
+    <tbody><tr class="world-row"><td>—</td><th scope="row">World <span class="country-ja">世界合計</span></th><td>2022</td><td>131</td><td>290</td><td>631</td><td class="combined-total">1,052</td><td class="household-focus">79</td></tr><tr><td>1</td><th scope="row"><span lang="en">China</span><span class="country-ja">中国</span></th><td class="estimate-year">2022</td><td class="sector-number">28.23<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number">65.07<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number">108.67<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">201.97</td><td class="household-focus">76</td></tr><tr><td>2</td><th scope="row"><span lang="en">India</span><span class="country-ja">インド</span></th><td class="estimate-year">2022</td><td class="sector-number">13.72<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">46.04<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">78.19<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">137.94</td><td class="household-focus">55</td></tr><tr><td>3</td><th scope="row"><span lang="en">United States</span><span class="country-ja">米国</span></th><td class="estimate-year">2022</td><td class="sector-number">4.01<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number">24.94<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number">24.72<span class="confidence conf-h" title="High confidence">H</span></td><td class="combined-total">53.67</td><td class="household-focus">73</td></tr><tr><td>4</td><th scope="row"><span lang="en">Pakistan</span><span class="country-ja">パキスタン</span></th><td class="estimate-year">2022</td><td class="sector-number">2.28<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">7.66<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">30.75<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">40.70</td><td class="household-focus">130</td></tr><tr><td>5</td><th scope="row"><span lang="en">Indonesia</span><span class="country-ja">インドネシア</span></th><td class="estimate-year">2022</td><td class="sector-number">13.76<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">11.05<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">14.73<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">39.54</td><td class="household-focus">53</td></tr><tr><td>6</td><th scope="row"><span lang="en">Nigeria</span><span class="country-ja">ナイジェリア</span></th><td class="estimate-year">2022</td><td class="sector-number">2.12<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">6.80<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">24.79<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">33.71</td><td class="household-focus">113</td></tr><tr><td>7</td><th scope="row"><span lang="en">Brazil</span><span class="country-ja">ブラジル</span></th><td class="estimate-year">2022</td><td class="sector-number">0.57<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number">10.24<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">20.29<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">31.10</td><td class="household-focus">94</td></tr><tr><td>8</td><th scope="row"><span lang="en">Mexico</span><span class="country-ja">メキシコ</span></th><td class="estimate-year">2022</td><td class="sector-number">5.80<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number">8.21<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number">13.37<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">27.38</td><td class="household-focus">105</td></tr><tr><td>9</td><th scope="row"><span lang="en">Egypt</span><span class="country-ja">エジプト</span></th><td class="estimate-year">2022</td><td class="sector-number">1.07<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">3.46<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">18.09<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">22.62</td><td class="household-focus">163</td></tr><tr><td>10</td><th scope="row"><span lang="en">Bangladesh</span><span class="country-ja">バングラデシュ</span></th><td class="estimate-year">2022</td><td class="sector-number">1.66<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">5.56<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">14.10<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">21.32</td><td class="household-focus">82</td></tr><tr><td>11</td><th scope="row"><span lang="en">Vietnam</span><span class="country-ja">ベトナム</span></th><td class="estimate-year">2022</td><td class="sector-number">4.34<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">3.96<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">7.08<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">15.38</td><td class="household-focus">72</td></tr><tr><td>12</td><th scope="row"><span lang="en">Türkiye</span><span class="country-ja">トルコ</span></th><td class="estimate-year">2022</td><td class="sector-number">2.69<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">2.51<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">8.69<span class="confidence conf-l" title="Low confidence: extrapolated estimate">L</span></td><td class="combined-total">13.89</td><td class="household-focus">102</td></tr><tr><td>13</td><th scope="row"><span lang="en">Ethiopia</span><span class="country-ja">エチオピア</span></th><td class="estimate-year">2022</td><td class="sector-number">1.19<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">3.84<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">8.54<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">13.58</td><td class="household-focus">69</td></tr><tr><td>14</td><th scope="row"><span lang="en">Philippines</span><span class="country-ja">フィリピン</span></th><td class="estimate-year">2022</td><td class="sector-number">5.11<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">4.66<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">2.95<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">12.73</td><td class="household-focus">26</td></tr><tr><td>15</td><th scope="row"><span lang="en">Thailand</span><span class="country-ja">タイ</span></th><td class="estimate-year">2022</td><td class="sector-number">3.58<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">2.88<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">6.18<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">12.64</td><td class="household-focus">86</td></tr><tr><td>16</td><th scope="row"><span lang="en">Tanzania</span><span class="country-ja">タンザニア</span></th><td class="estimate-year">2022</td><td class="sector-number">0.63<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">2.04<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">9.96<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">12.63</td><td class="household-focus">152</td></tr><tr><td>17</td><th scope="row"><span lang="en">Iran</span><span class="country-ja">イラン</span></th><td class="estimate-year">2022</td><td class="sector-number">0.86<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">2.88<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">8.21<span class="confidence conf-l" title="Low confidence: extrapolated estimate">L</span></td><td class="combined-total">11.94</td><td class="household-focus">93</td></tr><tr><td>18</td><th scope="row"><span lang="en">DR Congo</span><span class="country-ja">コンゴ民主共和国</span></th><td class="estimate-year">2022</td><td class="sector-number">0.96<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">3.08<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">6.15<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">10.19</td><td class="household-focus">62</td></tr><tr class="japan-row"><td>19</td><th scope="row"><span lang="en">Japan</span><span class="country-ja">日本</span></th><td class="estimate-year">2022</td><td class="sector-number">1.10<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number">1.49<span class="confidence conf-h" title="High confidence">H</span></td><td class="sector-number">7.40<span class="confidence conf-h" title="High confidence">H</span></td><td class="combined-total">9.99</td><td class="household-focus">60</td></tr><tr><td>20</td><th scope="row"><span lang="en">Iraq</span><span class="country-ja">イラク</span></th><td class="estimate-year">2022</td><td class="sector-number">1.40<span class="confidence conf-vl" title="Very low confidence: extrapolated estimate">VL</span></td><td class="sector-number">1.34<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="sector-number">6.38<span class="confidence conf-m" title="Medium confidence">M</span></td><td class="combined-total">9.12</td><td class="household-focus">143</td></tr></tbody>
+    </table></div>
+  </div>
+  <noscript><style>.comparison-controls{display:none!important}#percapita-panel[hidden]{display:block!important}</style></noscript>
+  <a class="international-jump" href="methodology.html#international-methodology" lang="en">Data: Sources &amp; Methodology <span aria-hidden="true">→</span></a>
+  <p class="confidence-legend"><strong>Confidence:</strong> H = High、M = Medium、L = Low（外挿）、VL = Very Low（外挿）。部門別に表示。</p>
+  <p class="method-note">2022年は推計の基準年で、元の実測・調査年は国・部門で異なる（例：日本の家庭系は2020年の測定値を2022年人口に換算）。低信頼度の推計には他国のデータを用いた外挿が含まれる。順位は推計総量の参考順であり、削減実績・統計の精度を比較するものではない。</p>
+  <p class="method-note">可食部・不可食部を含む。UNEPのDownstream Businessは本サイトでの小売・外食の総称。製造・卸売等は原則としてFAOのFood Lossの対象であり、日本の「事業系食品廃棄物等」全体とは集計範囲が異なる。一人当たり量は人口規模を調整した家庭系比較に有用。小売・外食の発生量は産業構造、輸出入に伴う流通構造、観光・外食需要などの影響も受ける。3部門合計の一人当たり量は公表整数値の合計による概算。</p>
+  <p class="source">Source: <a href="https://wedocs.unep.org/handle/20.500.11822/45230">UNEP, Food Waste Index Report 2024</a>｜<a href="https://wedocs.unep.org/handle/20.500.11822/45963">Appendix, 3.1–3.3: Level 1 data by country for all sectors</a>（2024年7月）より集計。総量は百万トン単位に換算・丸め。</p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong lang="en">Food Supply Chains &amp; Food Loss and Waste</strong><br><small>食品サプライチェーン＆食品ロス研究</small><p class="ai-credit" lang="en">AI-assisted by ChatGPT (OpenAI) — design, implementation and drafting.</p></div><div class="footer-nav"><a href="https://tomiontom.github.io/foodloss-portal/about.html"><span lang="en">About</span></a><a href="methodology.html"><span lang="en">Methodology</span></a></div></div></footer>
+<script>
+(function(){
+ const pc=document.getElementById('percapita-panel');
+ const annual=document.getElementById('annual-panel');
+ const p=document.getElementById('show-percapita');
+ const a=document.getElementById('show-annual');
+ function show(mode){
+  const isPerCapita=mode==='percapita';
+  pc.hidden=!isPerCapita;
+  annual.hidden=isPerCapita;
+  p.setAttribute('aria-pressed',String(isPerCapita));
+  a.setAttribute('aria-pressed',String(!isPerCapita));
+ }
+ p.addEventListener('click',()=>show('percapita'));
+ a.addEventListener('click',()=>show('annual'));
+})();
+</script>
+</body></html>
